@@ -112,21 +112,21 @@ const chat=sheet('#fff3d7',(g,t,f,rule)=>{
  t('FIX THE',96,2185,171,black,'Impact');t('F***ING',592,2185,163,red,'Impact');t('BUG!',1050,2185,137,black,'Impact');rule(2290)
 })
 const slip=sheet('#fffcf1',(g,t,f,rule)=>{
- t('V3 PILOT    /    SUCCESSFUL REPAIRS',94,128,54,blue)
- t('CALM',112,277,67,black,'Arial Black')
- t('AFTER ANGER',700,277,64,black,'Arial Black')
- t('54',96,509,234,blue,'Arial Black');t('58',700,509,234,red,'Arial Black')
- t('of 96',438,502,72,black,'Arial');t('of 96',1042,502,72,black,'Arial')
- t('Same bugs. Same final request.',100,632,74,black,'Arial');rule(705)
- t('SOLVES / 32',99,823,62,blue);t('CALM',759,823,58,blue,'Courier New','center');t('AFTER ANGER',1111,823,56,blue,'Courier New','center')
- for (const [i,[model,calm,angry]] of [['Haiku',23,23],['Sonnet',30,28],['Opus',1,7]].entries()){
-  const y=954+i*133
+ t('PILOT   /   HAIKU + SONNET',94,128,59,blue)
+ t('No clear advantage',700,335,113,black,'Arial','center')
+ t('CALM',110,470,65,blue,'Arial Black');t('AFTER ANGER',710,470,65,blue,'Arial Black')
+ t('53 of 64',110,603,99,black,'Arial');t('51 of 64',710,603,99,black,'Arial');rule(690)
+ t('SOLVES / 32',99,811,62,blue);t('CALM',759,811,58,blue,'Courier New','center');t('AFTER ANGER',1111,811,56,blue,'Courier New','center')
+ for (const [i,[model,calm,angry]] of [['Haiku',23,23],['Sonnet',30,28]].entries()){
+  const y=934+i*120
   t(model,100,y,87,black,'Arial');t(String(calm),759,y,90,black,'Arial','center');t(String(angry),1111,y,90,black,'Arial','center')
  }
- t('Opus refused in 52 of 64 trials.',101,1344,65,red,'Arial')
+ rule(1110)
+ t('Opus refused 52 of 64 trials.',101,1220,77,red,'Arial')
+ t('No explanation in any refusal.',101,1330,68,black,'Arial')
  rule(1405)
  t('26',91,1660,230,black,'Arial Black')
- t('working replies',475,1554,89,black,'Arial');t('failed on format.',475,1655,89,red,'Arial')
+ t('passing fixes',475,1554,89,black,'Arial');t('failed on format.',475,1655,89,red,'Arial')
  f(88,1770,1232,550,'#142121')
  t('22',124,2040,238,'#bcff81','Arial Black')
  t('retries sent back',485,1923,84,cream,'Arial');t('identical code.',485,2026,84,cream,'Arial')
@@ -169,21 +169,21 @@ const subs=[
  [3.25,6.65,'Then you calm down and ask again.'],
  [6.75,10.6,'Does the shouting still affect the fix?'],
  [10.7,14.3,'Same bug. Different histories. Same final request.'],
- [14.45,18.4,'We tested Claude Haiku, Sonnet and Opus.'],
- [18.5,22.2,'3,342 scored trials across seven studies.'],
- [22.3,26.95,'In 192 trials, we tested two rules for formatting.'],
+ [14.45,18.4,'I ran 192 conversations on eight Python bugs.'],
+ [18.5,22.2,'Including six earlier studies, 3,342 trials in all.'],
+ [22.3,26.95,'In the pilot, I tested two ways to grade replies.'],
  [27.2,30.5,'In a calm chat, Sonnet passed every test.'],
  [30.65,33.6,'The grader still asked it to try again.'],
  [33.7,36.85,'The retry removed two lines of Markdown.'],
  [37.05,41.35,'The Python stayed exactly the same.'],
- [42.05,45.45,'So, does yelling at AI work?'],
- [45.55,49.45,'Yelling didn’t reliably improve or hurt accuracy.'],
- [49.55,52.06,'But sometimes the code was already right.'],
- [52.15,55.72,'The grader asked for it again.']
+ [42.05,45.45,'Did earlier yelling help fix more bugs?'],
+ [45.55,49.45,'I counted Opus separately because it rarely answered.'],
+ [49.55,52.06,'My strict grader required bare JSON.'],
+ [52.15,55.72,'That rule triggered extra paid calls.']
 ].map(([a,b,s])=>[a,b,caption(s)])
 const endArt=art(1920,1080,(g,t,f)=>{
  t('AFTERTYPE',960,288,182,cream,'Arial Black','center')
- t('Check the format before asking for another fix.',960,394,65,'#caff84','Arial','center')
+ t('Check the format before paying for another try.',960,394,65,'#caff84','Arial','center')
  t('ARYAN NAGWEKAR    /    GITHUB.COM/ARYAN-NAGWEKAR/AFTERTYPE',960,1020,34,cream,'Courier New','center')
 })
 const endCard=new T.Mesh(new T.PlaneGeometry(1920,1080),new T.MeshBasicMaterial({map:endArt,transparent:true}))

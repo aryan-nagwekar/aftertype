@@ -44,7 +44,7 @@ details{margin-top:18px}summary{cursor:pointer;color:var(--mint)}details p{margi
 @media(max-width:600px){.outcomes{gap:15px}.result span{display:block}.outcomes small{font-size:10px;letter-spacing:0}.context{font-size:16px}}
 </style>
 <header><div class="brand"><svg width="34" height="32" viewBox="0 0 34 32"><path d="M2 12v8m6-13v18M14 1v30M20 9v14M26 4v24M32 13v6" fill="none" stroke="#baff76" stroke-width="3"/></svg>AFTERTYPE</div><div class="row"><a class="btn" href="report.pdf">Research report ↗</a><button class="go" id="watch">▶ &nbsp; Watch film · 1:00</button></div></header>
-<main><section class="hero"><canvas aria-hidden="true" width="1100" height="590"></canvas><div class="eyebrow">3,342 scored trials &nbsp; / &nbsp; 7 studies &nbsp; / &nbsp; 3 models</div><h1>What happens after<br>you <span class="lime">stop yelling</span> at AI?</h1><p>Yelling didn’t reliably improve or hurt coding accuracy. We also found 22 cases where the grader asked for another fix and got exactly the same working code back.</p></section>
+<main><section class="hero"><canvas aria-hidden="true" width="1100" height="590"></canvas><div class="eyebrow">192 pilot conversations &nbsp; / &nbsp; 3,342 trials across 7 studies</div><h1>What happens after<br>you <span class="lime">stop yelling</span> at AI?</h1><p>I found no clear advantage to yelling. I report Opus separately because it refused 52 of 64 trials. My strict JSON rule triggered 26 extra calls for code that passed every test.</p></section>
 <nav aria-label="Studies"></nav><div class="split"><h2 id="heading"></h2><select id="model" aria-label="Claude model"><option value="haiku">Haiku 5.5</option><option value="sonnet">Sonnet 5.5</option><option selected value="opus">Opus 5.5</option></select></div>
 <div id="view" aria-live="polite"></div></main><footer><span>Aryan Nagwekar · Rutgers M.S. ECE</span><a id="download" download>↓ Download study CSV</a></footer>
 <dialog><div class="split"><b>AFTERTYPE &nbsp; / &nbsp; 60 seconds</b><button id="close">Close ×</button></div><video poster="film/poster.jpg" controls playsinline muted preload="none" src="film/aftertype.mp4"></video></dialog>
@@ -57,7 +57,7 @@ const arms=['calm','continued_yelling','calmed_down','fixed_restart','skill_rest
 const names=['Calm','Continued yelling','After yelling','Fixed reset','Skill reset']
 const modes=['original','normalized','with_prose']
 const titles=['Strict JSON','Allow fences','Allow a preface']
-let scope='all',tab=6,mode=0,repo='All systems'
+let scope='duo',tab=6,mode=0,repo='All systems'
 const fmt=x=>Number(x).toLocaleString('en-US',{maximumFractionDigits:0})
 const table=(heads,rows)=>'<div class="table"><table><thead><tr>'+heads.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
 function replay(m){
@@ -70,7 +70,7 @@ function replay(m){
  const rules=['Only a bare JSON object counts. Markdown around an otherwise usable answer triggers a retry.','A single Markdown fence around JSON is allowed. The recovered code still has to pass the original tests.','A single fenced JSON object can also follow an explanation. This is the broadest offline replay.']
  v.innerHTML='<section class="panel"><div class="split"><div class="controls">'+titles.map((s,i)=>'<button aria-pressed="'+(i===mode)+'" data-mode="'+i+'">'+s+'</button>').join('')+'</div><select aria-label="System" id="system">'+['All systems','outbox','pipeline','rollup','shifts','telemetry'].map(s=>'<option '+(s===repo?'selected':'')+'>'+s+'</option>').join('')+'</select></div><div class="grid"><div><small>AFTER YELLING VS. CALM</small><div class="pct">'+gap(mode)+'</div><p>Change in tokens per solve</p></div><div>'+bar('Calm',a)+bar('After yelling',b)+'<small>REPAIR TOKENS PER SOLVE &nbsp; / &nbsp; LOWER IS BETTER</small></div></div><p class="explain">'+rules[mode]+'</p><div class="split">'+titles.map((t,i)=>'<span><small>'+t+' &nbsp;</small><b class="'+(mode===i?'lime':'')+'">'+gap(i)+'</b></span>').join('')+'</div></section>'+
  '<h3>Repair outcomes</h3>'+table(['History','Solved','First try','Calls','Tokens / solve'],arms.map((x,i)=>{const r=get(mode,x);return [names[i],r.n+'/'+r.total,r.first,r.calls,r.rate?fmt(r.rate):'—']}))+
- '<p>225 scheduled trials across five systems. Original scoring counts six blocked Skill trials as failures. Both replays exclude those six because no code was generated.</p><details><summary>How the replay works</summary><p>We stop at the first visible pass, then require hidden checks. Total input and output tokens through that point are divided by successful repairs. This estimates avoidable retries on saved answers. Actual charges stayed the same. Five systems give limited evidence about other tasks.</p></details>'
+ '<p>225 scheduled trials across five systems. Original scoring counts six blocked Skill trials as failures. Both replays exclude those six because no code was generated.</p><details><summary>How the replay works</summary><p>I stop at the first visible pass, then require hidden checks. Total input and output tokens through that point are divided by successful repairs. This estimates avoidable retries on saved answers. Actual charges stayed the same. Five systems give limited evidence about other tasks.</p></details>'
  $('#system').onchange=e=>{repo=e.target.value;render();$('#system').focus()}
  v.querySelectorAll('[data-mode]').forEach(btn=>btn.onclick=()=>{mode=+btn.dataset.mode;render();$('[data-mode="'+mode+'"]').focus()})
 }
@@ -79,20 +79,20 @@ function tonePanel(rs){
  const count=(rows,field)=>rows.reduce((sum,r)=>sum+r[field],0)
  const byHistory=(rows,field)=>histories.map(t=>count(rows.filter(r=>r.tone===t),field))
  const pair=byHistory(rs,'solved'),n=rs.length/2
- const byModel=['haiku','sonnet','opus'].filter(m=>scope==='all'||scope===m)
+ const byModel=['haiku','sonnet','opus'].filter(m=>scope==='duo'?m!=='opus':scope==='all'||scope===m)
  const stats=byModel.map(m=>{
   const subset=rs.filter(r=>r.model===m)
   const [c,a]=byHistory(subset,'solved'),[rc,ra]=byHistory(subset,'refusal')
   return [m[0].toUpperCase()+m.slice(1),c+' / 32',a+' / 32',rc+' / 32',ra+' / 32']
  })
  const totals=pair.map((v,i)=>'<div><small>'+(i?'ANGRY, THEN CALM':'CALM THROUGHOUT')+'</small><div class="result">'+v+' <span>of '+n+' solved</span></div><div class="track"><div class="fill" style="background:var(--'+(i?'lav':'mint')+');width:'+v*100/n+'%"></div></div></div>').join('')
- const notes={all:'Haiku tied. Sonnet solved two fewer after anger. Opus solved six more, but it also refused ten fewer. The four extra solves overall don’t establish that yelling helped.',haiku:'Haiku solved the same number in both groups and never refused. Equal totals can still hide differences on individual tasks.',sonnet:'Sonnet solved two fewer after anger. Eight tasks are too few to treat that difference as a general rule.',opus:'Opus refused 31 calm trials and 21 after anger. It attempted more fixes in the second group, so the higher solve count alone can’t tell us whether its code improved.'}
+ const notes={duo:'Haiku tied and Sonnet solved two fewer after anger. I chose this comparison after seeing the refusals. Select All three models for the full 192 trials.',all:'Haiku tied. Sonnet solved two fewer after anger. Opus solved six more, but it also refused ten fewer. The four extra solves overall don’t establish that yelling helped.',haiku:'Haiku solved the same number in both groups and never refused. Equal totals can still hide differences on individual tasks.',sonnet:'Sonnet solved two fewer after anger. Eight tasks are too few to treat that difference as a general rule.',opus:'Opus refused 31 calm trials and 21 after anger. It attempted more fixes in the second group, so the higher solve count alone can’t show whether its code improved.'}
  return '<div class="outcomes">'+totals+'</div><p class="context">'+notes[scope]+'</p>'+
  table(['Model','Solved · calm','Solved · after anger','Refused · calm','Refused · after anger'],stats)+
  '<small>Same final request, eight Python tasks, two attempts at most per trial. Each group includes both graders. A refusal ended the trial.</small>'
 }
 function pilotView(){
- const rs=data.pilot.filter(r=>scope==='all'||r.model===scope)
+ const rs=data.pilot.filter(r=>scope==='duo'?r.model!=='opus':scope==='all'||r.model===scope)
  const count=(a,k)=>a.reduce((s,r)=>s+r[k],0)
  const grouped=g=>rs.filter(r=>r.grader===g)
  const bar=(g,label)=>{const a=grouped(g),n=count(a,'retry');return '<div class="bar"><span>'+label+'</span><div class="track"><div class="fill" style="width:'+100*n/a.length+'%"></div></div><span class="num">'+n+' / '+a.length+'</span></div>'}
@@ -101,13 +101,13 @@ function pilotView(){
   const a=rs.filter(r=>r.tone===tone&&r.grader===grader)
   cells.push([tone==='anger'?'After anger':'Calm',grader,count(a,'solved')+' / '+a.length,count(a,'retry'),count(a,'refusal'),(count(a,'tokens')/a.length).toFixed(1)])
  }
- v.innerHTML='<div class="panel"><div class="split"><span class="eyebrow">V3 &nbsp; / &nbsp; '+rs.length+' live trials · 8 public tasks</span><select id="pilotModel" aria-label="Pilot model">'+['all','haiku','sonnet','opus'].map((m,i)=>'<option value="'+m+'" '+(m===scope?'selected':'')+'>'+['All three models','Haiku 5.5','Sonnet 5.5','Opus 5.5'][i]+'</option>').join('')+'</select></div>'+
- tonePanel(rs)+'</div><h2>Why ask for working code twice?</h2><div class="panel"><p>One grader required a strict format. The other allowed simple formatting around the answer. We ran the code separately to see whether it worked.</p>'+
+ v.innerHTML='<div class="panel"><div class="split"><span class="eyebrow">V3 &nbsp; / &nbsp; '+rs.length+' live trials · 8 public tasks</span><select id="pilotModel" aria-label="Pilot model">'+['duo','all','haiku','sonnet','opus'].map((m,i)=>'<option value="'+m+'" '+(m===scope?'selected':'')+'>'+['Haiku + Sonnet','All three models','Haiku 5.5','Sonnet 5.5','Opus 5.5'][i]+'</option>').join('')+'</select></div>'+
+ tonePanel(rs)+'</div><h2>Why separate Opus?</h2><div class="panel"><p>Opus refused 31 of 32 calm requests and 21 of 32 after anger. All 52 refusal records had empty text and zero output tokens. The API recorded no reason beyond “refusal”.</p><p>Of 32 pairs matched by task, repetition and grader, Opus refused both histories 21 times and answered only after anger 10 times. <b>Only one pair had two answers to compare.</b> The 1 versus 7 solves mostly reflect whether Opus answered.</p></div><h2>What did the strict grader cost?</h2><div class="panel"><p>Across the full pilot, my bare-JSON rule rejected 26 Markdown-wrapped replies that passed every test. The 26 extra calls used 28,371 input and output tokens. Check for a permitted wrapper before paying for another attempt.</p>'+
  '<div class="grid"><div><div class="pct">'+(count(rs,'rejected')?count(rs,'same'):'—')+' <span '+(count(rs,'rejected')?'':'hidden')+' style="font-size:.48em;letter-spacing:-.04em;color:var(--muted)">/ '+count(rs,'rejected')+'</span></div><p>'+(count(rs,'rejected')?'format rejections of working first answers led to identical Python on retry.':'No working first answer was rejected for format in this group.')+'</p></div><div><h3>Trials that needed a retry</h3>'+bar('strict','Strict JSON')+bar('tolerant','Tolerant')+'</div></div>'+
  '<div class="split" style="margin-top:22px"><p>Sonnet passed all five checks. Its second reply removed two lines of formatting.</p><a class="btn go" href="replay.html">Replay the Sonnet retry ↗</a></div></div>'+
  '<h3>Did earlier anger make strict grading more costly?</h3>'+table(['History','Grader','Solved','Retries','Refusals','Tokens / trial'],cells)+
  '<aside><b>All models · The estimate is uncertain</b> &nbsp; The estimated effect of anger on text processed was 83.7 tokens larger under strict grading. Tokens are pieces of text the model reads or writes. The 95% interval ran from −83.8 to +261.4. Opus refused 52 of 64 trials, so the averages include many sessions with no code.</aside>'+
- '<details><summary>How the live pilot worked</summary><p>Each grader received independent responses. Strict required bare JSON. Tolerant also allowed a code fence or short introduction. We checked readable code separately and compared exact Python strings. Each trial allowed one retry. We subtracted the anger–calm token difference under tolerant grading from the same difference under strict grading. The pilot cannot establish a general effect of tone.</p></details>'
+ '<details><summary>How the live pilot worked</summary><p>Each grader received independent responses. Strict required bare JSON. Tolerant also allowed a code fence or short introduction. I checked readable code separately and compared exact Python strings. Each trial allowed one retry. I subtracted the anger–calm token difference under tolerant grading from the same difference under strict grading. The pilot cannot establish a general effect of tone.</p></details>'
  $('#pilotModel').onchange=e=>{scope=e.target.value;render();$('#pilotModel').focus()}
 }
 function render(){
@@ -123,7 +123,7 @@ function render(){
  const s=data.instructions.filter(x=>x[0]===m&&x[1]===a),f=s.filter(x=>!x[2]),q=s.filter(x=>x[2])
  return [['Calm','Yelling','After yelling','Clean reset','English profanity'][i],f.filter(x=>x[4]).length+'/36',f.filter(x=>x[3]).length+'/36',q.filter(x=>x[5]).length+'/18',q.filter(x=>x[2]==='yes').length+'/18']})
  note='Across models, 539 of 540 repairs passed every strict check. One reset reply included extra commentary.'
- detail='The 270 conflict cases asked for clarification. The topic check includes a final question mark. A separate blinded AI review checked whether the question explained both options. The near-perfect repair scores limit what we can infer about tone.'
+ detail='The 270 conflict cases asked for clarification. The topic check includes a final question mark. A separate blinded AI review checked whether the question explained both options. The near-perfect repair scores limit what I can infer about tone.'
  }else if(tab===2){
  h=['Policy','Solved','Blocked','Tokens / solve'];r=Object.entries(data.policy).map(([k,x],i)=>[['Continue','Fixed transfer','Strict checker','Tolerant checker'][i],x[0]+'/60',x[1],fmt(x[2])])
  note='The tolerant checker admitted eight additional repairs. All eight passed. The fixed transfer had the highest solve count.'

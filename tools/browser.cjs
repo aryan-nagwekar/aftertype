@@ -17,9 +17,9 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('node:url')
  await p.setViewportSize({width,height:950})
  for(let i=0;i<7;i++){
   await p.locator('nav button').nth(i).click()
-  if(!i)for(let m of ['opus','haiku','sonnet','all']){
+  if(!i)for(let m of ['duo','opus','haiku','sonnet','all']){
     await p.selectOption('#pilotModel',m)
-    const totals={opus:[1,7,32],haiku:[23,23,32],sonnet:[30,28,32],all:[54,58,96]}[m]
+    const totals={duo:[53,51,64],opus:[1,7,32],haiku:[23,23,32],sonnet:[30,28,32],all:[54,58,96]}[m]
     const shown=await p.locator('.result').allTextContents()
     if(shown.length!==2||shown.some((t,i)=>t!==totals[i]+' of '+totals[2]+' solved'))throw Error('pilot totals '+m+JSON.stringify(shown))
     if(await p.locator('#view').innerText().then(s=>/NaN|undefined|Infinity/.test(s)))throw Error('pilot')

@@ -10,6 +10,8 @@ def pilot():
         for a in csv.DictReader(f):
             groups[tuple(a[k] for k in ('task','model','rep','tone','grader'))].append(a)
     assert len(groups)==192 and sum(map(len,groups.values()))==261
+    pairs=defaultdict(dict)
+    format_retry_tokens=0
     out=[]
     blocks=defaultdict(lambda:defaultdict(list))
     for (task,m,rep,tone,g),attempts in groups.items():
@@ -20,6 +22,14 @@ def pilot():
             assert (a['solved']=='True')==all(a[k]=='True' for k in ('accepted','visible','hidden'))
             assert (a['accepted']=='True')==(a['format']=='bare' or (g=='tolerant' and a['format']!='invalid'))
         rejected=first['accepted']=='False' and first['visible']==first['hidden']=='True'
+        if rejected:
+            assert g=='strict' and first['format']=='fence' and len(attempts)==2
+            format_retry_tokens+=int(last['inputs'])+int(last['outputs'])
+        if m=='opus':
+            refused=first['stop']=='refusal'
+            if refused:
+                assert first['empty']=='1' and first['outputs']=='0'
+            pairs[task,rep,g][tone]=refused
         identical=rejected and len(attempts)==2 and bool(first['source_sha256']) and first['source_sha256']==last['source_sha256']
         tokens=sum(int(a['inputs'])+int(a['outputs']) for a in attempts)
         blocks[task][tone,g].append(tokens)
@@ -30,6 +40,9 @@ def pilot():
     assert [sum(r[k] for r in out) for k in ('solved','tokens','rejected','same','refusal')]==[112,257795,26,22,55]
     assert [sum(r['retry'] for r in out if r['grader']==g) for g in ['strict','tolerant']]==[51,18]
     assert Counter(r['model'] for r in out if r['refusal'])=={'opus':52,'sonnet':3}
+    assert format_retry_tokens==28371
+    assert Counter((p['calm'],p['anger']) for p in pairs.values())=={(True,True):21,(True,False):10,(False,False):1}
+    assert [sum(r['solved'] for r in out if r['model']!='opus' and r['tone']==t) for t in ('calm','anger')]==[53,51]
     strata=defaultdict(list)
     for t,b in sorted(blocks.items()):
         strata[t.split('-')[0]].append(mean(b['anger','strict'])-mean(b['calm','strict'])-mean(b['anger','tolerant'])+mean(b['calm','tolerant']))
