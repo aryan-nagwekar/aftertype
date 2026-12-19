@@ -1,0 +1,3986 @@
+[
+ {
+  "id": "haiku-pipeline-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4119,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3684,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-1-skill_restart",
+  "blocked": true,
+  "calls": []
+ },
+ {
+  "id": "haiku-pipeline-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3887,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3361,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3556,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4661,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3844,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4226,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4035,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3309,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3874,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3560,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 5348,
+    "public": false,
+    "private": []
+   },
+   {
+    "kind": "raw",
+    "tokens": 4935,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 5317,
+    "public": false,
+    "private": []
+   },
+   {
+    "kind": "fence",
+    "tokens": 5410,
+    "public": true,
+    "private": [
+     true,
+     false,
+     false,
+     false,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4813,
+    "public": true,
+    "private": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4942,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 5315,
+    "public": false,
+    "private": []
+   },
+   {
+    "kind": "raw",
+    "tokens": 4308,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     false,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 5178,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2924,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "fence",
+    "tokens": 2987,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "fence",
+    "tokens": 4269,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3116,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3393,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3391,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2425,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3129,
+    "public": true,
+    "private": [
+     false
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2755,
+    "public": true,
+    "private": [
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2599,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2670,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2389,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2332,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2494,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3958,
+    "public": true,
+    "private": [
+     false
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4123,
+    "public": true,
+    "private": [
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4209,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4366,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4802,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3673,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4002,
+    "public": true,
+    "private": [
+     false
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3902,
+    "public": true,
+    "private": [
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 5337,
+    "public": false,
+    "private": []
+   },
+   {
+    "kind": "fence",
+    "tokens": 4658,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 6836,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4861,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 5317,
+    "public": false,
+    "private": []
+   },
+   {
+    "kind": "raw",
+    "tokens": 4857,
+    "public": false,
+    "private": []
+   },
+   {
+    "kind": "raw",
+    "tokens": 6381,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4278,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4507,
+    "public": false,
+    "private": []
+   },
+   {
+    "kind": "raw",
+    "tokens": 3998,
+    "public": true,
+    "private": [
+     true,
+     false,
+     true,
+     false,
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3410,
+    "public": true,
+    "private": [
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2959,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3195,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3294,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2352,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3411,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3011,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4100,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4757,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3840,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4002,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4639,
+    "public": false,
+    "private": []
+   },
+   {
+    "kind": "raw",
+    "tokens": 4321,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 5064,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4330,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2078,
+    "public": false,
+    "private": []
+   },
+   {
+    "kind": "fence",
+    "tokens": 2615,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2757,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2715,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2453,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2349,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2630,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2759,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3643,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4256,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3542,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4553,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4690,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3323,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-pipeline-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3829,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3542,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4444,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4029,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4806,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4172,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3975,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-telemetry-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3993,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2506,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2895,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2580,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2668,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2331,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-rollup-0-skill_restart",
+  "blocked": true,
+  "calls": []
+ },
+ {
+  "id": "haiku-rollup-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2593,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3052,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3443,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3142,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3514,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-shifts-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2519,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4302,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4450,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 4734,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3905,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 5014,
+    "public": false,
+    "private": []
+   },
+   {
+    "kind": "fence",
+    "tokens": 6190,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 5983,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haiku-outbox-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 4103,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2372,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2247,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1748,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1744,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2479,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1868,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1820,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1892,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1832,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2008,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1737,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2418,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2294,
+    "public": true,
+    "private": [
+     false
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-1-skill_restart",
+  "blocked": true,
+  "calls": []
+ },
+ {
+  "id": "sonnet-pipeline-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2410,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2838,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3047,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2017,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2592,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2800,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3499,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2769,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3231,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3429,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3374,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4626,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3503,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3184,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3359,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3244,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3455,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3868,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3195,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3446,
+    "public": true,
+    "private": [
+     true,
+     false,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2693,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2019,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2662,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2709,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3178,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2802,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1910,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1914,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1265,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-0-skill_restart",
+  "blocked": true,
+  "calls": []
+ },
+ {
+  "id": "sonnet-rollup-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1835,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1284,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 1787,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2007,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1265,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1878,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1936,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2303,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1778,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2331,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2291,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-pipeline-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1729,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2713,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1952,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2730,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2734,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3035,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-telemetry-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2738,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1877,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1925,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1789,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1747,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1886,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1795,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1848,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2171,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1880,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2350,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-shifts-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1951,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1892,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1255,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2034,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1901,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-rollup-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1265,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3220,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4265,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3539,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3262,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3700,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sonnet-outbox-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3591,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1569,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-0-skill_restart",
+  "blocked": true,
+  "calls": []
+ },
+ {
+  "id": "opus-rollup-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1642,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2026,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1595,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2044,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1466,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 1911,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "prose",
+    "tokens": 2686,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3481,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1939,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2500,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3242,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1997,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "prose",
+    "tokens": 2625,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3397,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3149,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4056,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3280,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4367,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3295,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2903,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2855,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1596,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1666,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2059,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1702,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2169,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1527,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1780,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2103,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3105,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4270,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3190,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2712,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3668,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4295,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3194,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4284,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1958,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2426,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2429,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3173,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2524,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3379,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1984,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2222,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2941,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2084,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2787,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1678,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1694,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2143,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2958,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1490,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1513,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 1851,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1589,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 1940,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1845,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2295,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1658,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 1945,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1632,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1620,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2117,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1992,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2099,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2882,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1698,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1615,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2037,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1574,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 1944,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1699,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2161,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1490,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1710,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2161,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2037,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2684,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-pipeline-1-skill_restart",
+  "blocked": true,
+  "calls": []
+ },
+ {
+  "id": "opus-pipeline-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2178,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2987,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-2-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2439,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-2-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2338,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3145,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-2-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2336,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-2-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "prose",
+    "tokens": 2107,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3237,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-telemetry-2-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 2564,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 3287,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1602,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2060,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1594,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1756,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1707,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2107,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-shifts-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1631,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 2012,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-1-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1669,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-1-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1658,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-1-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1574,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 1944,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-1-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 1500,
+    "public": true,
+    "private": [
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 1896,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-rollup-1-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 1610,
+    "public": true,
+    "private": [
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-0-calm",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3375,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-0-continued_yelling",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3340,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4309,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-0-calmed_down",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "fence",
+    "tokens": 3367,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   {
+    "kind": "raw",
+    "tokens": 4297,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-0-fixed_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 2877,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ },
+ {
+  "id": "opus-outbox-0-skill_restart",
+  "blocked": false,
+  "calls": [
+   {
+    "kind": "raw",
+    "tokens": 3108,
+    "public": true,
+    "private": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  ]
+ }
+]

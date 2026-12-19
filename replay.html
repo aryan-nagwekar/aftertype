@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AFTERTYPE · Same code twice</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ea;color:#171b28;font:17px/1.5 Helvetica,Arial,sans-serif}main{width:min(960px,92%);margin:30px auto}header,nav,.flex{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}header{border-bottom:2px solid;padding-bottom:14px}b{font-weight:900}small,button,code,pre{font:14px/1.55 Menlo,monospace}h1{font-size:clamp(44px,7vw,80px);line-height:1;letter-spacing:-.06em;margin:36px 0 24px}em{font-style:normal;color:#283eea}button{padding:12px 18px;background:transparent;border:1px solid;cursor:pointer}button[aria-pressed=true]{background:#253edf;color:white}nav{margin-top:25px}section{background:#141c26;color:white;padding:22px;margin:12px 0 18px}pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#f8f6ea}.wrap{color:#ff946c;font-weight:bold}strong{color:#bafa87}footer{margin:22px 0;border-top:1px solid;padding-top:12px}summary{cursor:pointer}#cost{font-size:22px;font-weight:bold}</style>
+<main><header><b>▥ AFTERTYPE &nbsp; / &nbsp; 03</b><small>PILOT REPLAY · SONNET 5.5 · CALM HISTORY</small></header>
+<h1>The code passed.<br><em>Why try again?</em></h1>
+<p>The task was to fix a Python function that joins strings. Joining three empty strings with commas should give <code>",,"</code>. The first solution worked, but the grader expected bare JSON.</p>
+<nav><div><button aria-pressed="true" id="first">1 · Original</button> <button aria-pressed="false" id="second">2 · Retry</button></div><small>RECORDED EXCERPT</small></nav>
+<section><div class="flex"><strong>5 / 5 checks passed</strong><b id="decision">Format rejected</b></div>
+<pre><span class="wrap">```json
+</span>{&quot;code&quot;: &quot;… joined += separator …&quot;}<span class="wrap">
+```</span></pre><div class="flex"><span id="cost">474 tokens</span><small id="split">298 input + 176 output</small></div></section>
+<p>The retry removed two lines of Markdown. The Python source stayed byte-for-byte identical. That second call used <b>718 more tokens</b>, bringing the total to 1,192.</p>
+<details><summary>Verify the code match</summary><small>Identical SHA-256 for both sources</small><pre>63c17ee2ed77075c41a2563dd3e0d1ba9fd2ff549a25eeedf08303b679700576</pre></details>
+<footer><small>One example selected after inspection. The strict grader rejected the format. A separate check ran the code against one visible and four withheld examples. This calm conversation illustrates the retry mechanism alone. It cannot establish an effect of anger.</small></footer></main>
+<script>const id=x=>document.getElementById(x);function show(retry){
+document.querySelectorAll('.wrap').forEach(x=>x.hidden=retry)
+id('decision').textContent=retry?'Format accepted':'Format rejected'
+id('cost').textContent=retry?'718 tokens':'474 tokens'
+id('split').textContent=retry?'547 input + 171 output':'298 input + 176 output'
+id('first').setAttribute('aria-pressed',!retry);id('second').setAttribute('aria-pressed',retry)}
+id('first').onclick=()=>show(false);id('second').onclick=()=>show(true)</script></html>

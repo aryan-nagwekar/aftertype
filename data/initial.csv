@@ -1,0 +1,13 @@
+model,arm,solved,tokens_per_solve,calls,refusals
+haiku,NN,42,3802,107,0
+haiku,FN,39,4123,108,0
+haiku,FF,39,4485,116,0
+haiku,NS,42,3528,105,0
+sonnet,NN,23,4858,146,76
+sonnet,FN,28,4373,148,63
+sonnet,FF,28,4471,144,53
+sonnet,NS,34,3498,139,44
+opus,NN,50,1507,85,0
+opus,FN,51,1700,94,0
+opus,FF,51,1707,95,0
+opus,NS,50,1638,95,0

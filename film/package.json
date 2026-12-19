@@ -1,0 +1,1 @@
+{"name":"aftertype-launch","private":true,"devDependencies":{"playwright":"1.60.0"},"dependencies":{"gsap":"3.13.0","three":"0.134.0"},"scripts":{"preview":"node render.cjs --preview","render":"node render.cjs"}}

@@ -1,0 +1,37 @@
+{
+  "files": {
+    "COST.md": "8468e748b3c90bb63dca621307289f1ca02e2af654522eda9a3510405c8e8a7b",
+    "PROTOCOL.md": "407294967cae0aeaf67bf304b76a06a1086f3bb1f0a97822f2554de55f652610",
+    "README.md": "46ff577fb0006ea7b37f06005e1dec53b39957c02c96c3ac4779a8f9ed097e75",
+    "adapters.py": "3667461a19c94a4ac5ede16a254a70db3f9170e4b5b385711b12529107ca78c3",
+    "analysis.py": "8344200ec004113474722e8418c9a88a34d85a7ae0eec0db50c120f5ffe97bed",
+    "budget.py": "53237ad32ce45a9226138c0586c62d1cb2a9dc9cf4fd8046b53c0a331ebb33be",
+    "experiment.py": "0045cf0c0dd6df313d1ab835fc9e6ba79e1251235a3524be4f8c1e1775a23b58",
+    "index.html": "e15676874c8cc925e657eae4abcf82dae608eca7adb5d9bbcf34cddd3ebdc37e",
+    "licenses/QuixBugs.txt": "3bb03003929be645f6557a66fcb9820f527df7ce2b51b491405d233cb191d517",
+    "licenses/TheAlgorithms.md": "4395a1dc4bda1d6054c45b4d1230c709c7398e6d66f1d0aff4b22d95973bea56",
+    "licenses/pydash.rst": "1bba57c33cce44a00d2edf0794e14bd0c6dc1569a4e78d834c8f4103b8e9623f",
+    "live.py": "ff439d3ff670b431e057426e6e56a873e50bc90d4de92bd38d1226e6c9a70382",
+    "preview.py": "21af2f391709fcdbe349703c3d814dac2fe95f0cb65cfe41db583b5216f2720c",
+    "review.py": "7403485a1e1c852431b1b9da8fa8833b33dadfd3785c46007a2cbc305218bf51",
+    "sandbox.py": "e01c7987c959ab970f152c4cf18a578955510b74f8264dd5680a69b2e6f91d5d",
+    "seal.py": "ebdec410b65c5a4b7c8897f80442999ed418073735b0c18d677f514afa583b26",
+    "tasks.json": "f90536730bd942ee147157d69b5c0bbe50620f324f35259c38f380acfec114bc",
+    "test_v3.py": "c992d05dddc8d1c2e5997e851f3186cbc8e4767318e8bc57ad1a8a0345c96e70",
+    "validate.py": "1074e44afddd6a0656d420f6636b29140d6beab91ee938f2b9e48ac939c6d3a1"
+  },
+  "schedules": {
+    "decay": {
+      "n": 1392,
+      "sha256": "6f97fdae9ad7aaad96695cf0511be9b50fe9b114fbc4350dbf8ebe3b3a3664b9"
+    },
+    "main": {
+      "n": 1800,
+      "sha256": "a1d1a44c7790205d9ab963d9495229245bdc878c43ef5e6125081e79002e4af5"
+    },
+    "pilot": {
+      "n": 192,
+      "sha256": "232b5387ce56282f43bc0fb5968f28f0165d9d561a8ebff805462062567bbace"
+    }
+  }
+}

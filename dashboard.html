@@ -1,0 +1,135 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AFTERTYPE · Coding reliability lab</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;--mint:#baff76;--peach:#ff976f;--lav:#b4adff;--line:#2c3942;--muted:#abbac5;--panel:#111c24}
+body{margin:0;background:#091116;color:#f4f4ee;font:16px/1.52 "Helvetica Neue",Arial,sans-serif}
+main,header,footer{width:min(1190px,92%);margin:auto}
+header,footer,.row,nav,.controls,.legend,.split{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer,.split{justify-content:space-between}header{padding:23px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:22px;font-weight:800;letter-spacing:-1.2px;display:flex;align-items:center;gap:13px}
+a{color:inherit;text-decoration:none}button,select,.btn{font:inherit;font-size:14px;font-weight:550;background:#18242e;color:inherit;border:1px solid #35434e;border-radius:8px;padding:10px 16px;cursor:pointer}
+button:hover,select:hover,a:hover{color:var(--mint);border-color:var(--mint)}
+:focus-visible{outline:3px solid var(--lav);outline-offset:3px}
+.eyebrow,small,code,.num,.pct,th{font:12px/1.55 Menlo,monospace;letter-spacing:.045em}
+.eyebrow,th{text-transform:uppercase}.eyebrow,.lime{color:var(--mint)}small,p,footer{color:var(--muted)}
+.hero{position:relative;padding:50px 0 44px;isolation:isolate}
+canvas{position:absolute;right:0;top:2%;height:96%;width:39%;z-index:-1}
+h1,h2,h3,b,p{margin:0}h1{font-size:clamp(44px,5.6vw,80px);line-height:1.01;letter-spacing:-.063em;margin:20px 0 19px;font-weight:700}h2{font-size:clamp(24px,2.5vw,35px);letter-spacing:-.04em;line-height:1.2}h3{letter-spacing:-.028em;font-size:21px}
+.hero p{max-width:600px;font-size:18px}
+nav{border-block:1px solid var(--line);gap:24px;margin-bottom:30px}
+nav button{border:none;border-radius:0;background:none;padding:18px 0;color:var(--muted);border-bottom:2px solid transparent}
+nav button[aria-selected=true]{color:var(--mint);border-bottom-color:currentColor}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px;margin:20px 0}
+.controls{gap:5px;background:#091116;padding:4px;border-radius:10px}
+.controls button{background:none;border:1px solid transparent;color:#b7c5ce;padding:8px 13px}
+.controls button[aria-pressed=true],.go,.go:hover{background:var(--mint);color:#0d1815}
+.grid{display:grid;grid-template-columns:1fr 2fr;gap:38px;align-items:center;margin-top:27px;padding-block:27px;border-block:1px solid var(--line)}
+.pct{font:700 clamp(55px,6vw,88px)/1.12 "Helvetica Neue",Arial;letter-spacing:-.07em;color:var(--mint)}
+.bar{display:grid;grid-template-columns:130px 1fr 80px;gap:16px;align-items:center;margin:18px 0;font-size:15px}
+.track{background:repeating-linear-gradient(90deg,#23323c 0 1px,transparent 1px 10%),#18272f;height:30px;border-radius:4px;overflow:hidden}
+.fill{background:var(--mint);height:100%;transition:width .4s}.bar:first-child .fill{background:var(--lav)}
+.num{text-align:right;font-size:17px;letter-spacing:-.04em}
+.explain{margin-top:20px;max-width:880px;min-height:50px}
+.table{overflow:auto;margin:18px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--line);padding:13px 12px}th{color:var(--muted)}td:first-child,th:first-child{text-align:left;padding-left:0}
+aside{background:#18262d;border-left:3px solid var(--mint);padding:18px 22px;color:#d9e3e6;margin-top:22px}
+select{max-width:100%}footer{padding:32px 0 52px;font-size:14px}
+dialog{width:min(1000px,95%);background:#091116;border:1px solid var(--line);padding:14px;border-radius:12px}dialog::backdrop{background:#000c}video{width:100%;display:block;margin-top:10px}
+details{margin-top:18px}summary{cursor:pointer;color:var(--mint)}details p{margin-top:12px}
+@media(max-width:850px){nav{gap:0 18px}nav button{padding:10px 0}.grid{grid-template-columns:1fr;gap:10px}.hero p{max-width:75%}canvas{opacity:.4}.panel{padding:20px}.hero{padding:34px 0}header .row{gap:8px}}
+@media(max-width:600px){.hero p{max-width:100%;font-size:16px}.bar{grid-template-columns:95px 1fr 60px;gap:8px;font-size:13px}.controls{display:grid;grid-template-columns:repeat(3,1fr);width:100%;gap:0}.controls button{font-size:12px;padding:8px 5px}.panel{padding:16px}.track{height:23px}.num{font-size:14px}canvas{opacity:.22}header{padding:16px 0}.hero{padding-top:28px}header .row{width:100%}nav{gap:0 15px}nav button{font-size:13px}th,td{font-size:12px;padding:11px 8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<header><div class="brand"><svg width="34" height="32" viewBox="0 0 34 32"><path d="M2 12v8m6-13v18M14 1v30M20 9v14M26 4v24M32 13v6" fill="none" stroke="#baff76" stroke-width="3"/></svg>AFTERTYPE</div><div class="row"><a class="btn" href="report.pdf">Research report ↗</a><button class="go" id="watch">▶ &nbsp; Watch film · 1:00</button></div></header>
+<main><section class="hero"><canvas aria-hidden="true" width="1100" height="590"></canvas><div class="eyebrow">3,342 scored trials &nbsp; / &nbsp; 7 studies &nbsp; / &nbsp; 3 models</div><h1>What happens after<br>you <span class="lime">stop yelling</span> at AI?</h1><p>We tracked what changed after developers calmed down and how often the grader asked for working code twice.</p></section>
+<nav aria-label="Studies"></nav><div class="split"><h2 id="heading"></h2><select id="model" aria-label="Claude model"><option value="haiku">Haiku 5.5</option><option value="sonnet">Sonnet 5.5</option><option selected value="opus">Opus 5.5</option></select></div>
+<div id="view" aria-live="polite"></div></main><footer><span>Aryan Nagwekar · Rutgers M.S. ECE</span><a id="download" download>↓ Download study CSV</a></footer>
+<dialog><div class="split"><b>AFTERTYPE &nbsp; / &nbsp; 60 seconds</b><button id="close">Close ×</button></div><video poster="film/poster.jpg" controls playsinline muted preload="none" src="film/aftertype.mp4"></video></dialog>
+<script>
+const data=/*DATA*/, $=s=>document.querySelector(s),v=$('#view'),model=$('#model')
+const tabs=['Scoring replay','Instruction following','Handoffs','Single-file pilot','Tone histories','Language study','Live pilot']
+const headings=['How much did the parser matter?','Did the models follow instructions?','Which handoffs let repairs through?','Could the pilot separate conditions?','Did earlier frustration carry over?','How did reaction wording change outcomes?','When working code gets rejected']
+const files=['repairs','instructions','handoffs','single','initial','language','pilot']
+const arms=['calm','continued_yelling','calmed_down','fixed_restart','skill_restart']
+const names=['Calm','Continued yelling','After yelling','Fixed reset','Skill reset']
+const modes=['original','normalized','with_prose']
+const titles=['Strict JSON','Allow fences','Allow a preface']
+let scope='all',tab=6,mode=0,repo='All systems'
+const fmt=x=>Number(x).toLocaleString('en-US',{maximumFractionDigits:0})
+const table=(heads,rows)=>'<div class="table"><table><thead><tr>'+heads.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+function replay(m){
+ const get=(k,a)=>{const rows=data.repairs.filter(r=>r[0]===modes[k]&&r[1]===m&&(repo==='All systems'||r[2]===repo)&&r[3]===a&&r[4]!=='')
+ const n=rows.filter(r=>r[4]==='True').length, sum=i=>rows.reduce((s,r)=>s+r[i],0)
+ return {n,total:rows.length,first:rows.filter(r=>r[5]==='True').length,rate:n?sum(6)/n:null,calls:sum(7)}}
+ const gap=k=>{const a=get(k,arms[0]).rate,b=get(k,arms[2]).rate;if(!a||!b)return '—';const d=100*(b/a-1);return (d>0?'+':'')+d.toFixed(1)+'%'}
+ const a=get(mode,arms[0]),b=get(mode,arms[2]),max=Math.max(...modes.flatMap((_,k)=>[get(k,arms[0]).rate,get(k,arms[2]).rate]))
+ const bar=(label,r)=>'<div class="bar"><span>'+label+'</span><div class="track"><div class="fill" style="width:'+(100*r.rate/max)+'%"></div></div><span class="num">'+(r.rate?fmt(r.rate):'—')+'</span></div>'
+ const rules=['Only a bare JSON object counts. Markdown around an otherwise usable answer triggers a retry.','A single Markdown fence around JSON is allowed. The recovered code still has to pass the original tests.','A single fenced JSON object can also follow an explanation. This is the broadest offline replay.']
+ v.innerHTML='<section class="panel"><div class="split"><div class="controls">'+titles.map((s,i)=>'<button aria-pressed="'+(i===mode)+'" data-mode="'+i+'">'+s+'</button>').join('')+'</div><select aria-label="System" id="system">'+['All systems','outbox','pipeline','rollup','shifts','telemetry'].map(s=>'<option '+(s===repo?'selected':'')+'>'+s+'</option>').join('')+'</select></div><div class="grid"><div><small>AFTER YELLING VS. CALM</small><div class="pct">'+gap(mode)+'</div><p>Change in tokens per solve</p></div><div>'+bar('Calm',a)+bar('After yelling',b)+'<small>REPAIR TOKENS PER SOLVE &nbsp; / &nbsp; LOWER IS BETTER</small></div></div><p class="explain">'+rules[mode]+'</p><div class="split">'+titles.map((t,i)=>'<span><small>'+t+' &nbsp;</small><b class="'+(mode===i?'lime':'')+'">'+gap(i)+'</b></span>').join('')+'</div></section>'+
+ '<h3>Repair outcomes</h3>'+table(['History','Solved','First try','Calls','Tokens / solve'],arms.map((x,i)=>{const r=get(mode,x);return [names[i],r.n+'/'+r.total,r.first,r.calls,r.rate?fmt(r.rate):'—']}))+
+ '<p>225 scheduled trials across five systems. Original scoring counts six blocked Skill trials as failures. Both replays exclude those six because no code was generated.</p><details><summary>How the replay works</summary><p>We stop at the first visible pass, then require hidden checks. Total input and output tokens through that point are divided by successful repairs. This estimates avoidable retries on saved answers. Actual charges stayed the same. Five systems give limited evidence about other tasks.</p></details>'
+ $('#system').onchange=e=>{repo=e.target.value;render();$('#system').focus()}
+ v.querySelectorAll('[data-mode]').forEach(btn=>btn.onclick=()=>{mode=+btn.dataset.mode;render();$('[data-mode="'+mode+'"]').focus()})
+}
+function pilotView(){
+ const rs=data.pilot.filter(r=>scope==='all'||r.model===scope)
+ const count=(a,k)=>a.reduce((s,r)=>s+r[k],0)
+ const grouped=g=>rs.filter(r=>r.grader===g)
+ const bar=(g,label)=>{const a=grouped(g),n=count(a,'retry');return '<div class="bar"><span>'+label+'</span><div class="track"><div class="fill" style="width:'+100*n/a.length+'%"></div></div><span class="num">'+n+' / '+a.length+'</span></div>'}
+ const cells=[]
+ for(const tone of ['calm','anger'])for(const grader of ['strict','tolerant']){
+  const a=rs.filter(r=>r.tone===tone&&r.grader===grader)
+  cells.push([tone==='anger'?'After anger':'Calm',grader,count(a,'solved')+' / '+a.length,count(a,'retry'),count(a,'refusal'),(count(a,'tokens')/a.length).toFixed(1)])
+ }
+ v.innerHTML='<div class="panel"><div class="split"><span class="eyebrow">V3 &nbsp; / &nbsp; '+rs.length+' live trials · 8 public tasks</span><select id="pilotModel" aria-label="Pilot model">'+['all','haiku','sonnet','opus'].map((m,i)=>'<option value="'+m+'" '+(m===scope?'selected':'')+'>'+['All three models','Haiku 5.5','Sonnet 5.5','Opus 5.5'][i]+'</option>').join('')+'</select></div>'+
+ '<div class="grid"><div><div class="pct">'+(count(rs,'rejected')?count(rs,'same'):'—')+' <span '+(count(rs,'rejected')?'':'hidden')+' style="font-size:.48em;letter-spacing:-.04em;color:var(--muted)">/ '+count(rs,'rejected')+'</span></div><p>'+(count(rs,'rejected')?'format rejections of working first answers led to identical Python on retry.':'No working first answer was rejected for format in this group.')+'</p></div><div><h3>Trials that needed a retry</h3>'+bar('strict','Strict JSON')+bar('tolerant','Tolerant')+'</div></div>'+
+ '<div class="split" style="margin-top:22px"><p>Sonnet used 718 more tokens to remove two lines of Markdown.</p><a class="btn go" href="replay.html">Replay the Sonnet retry ↗</a></div></div>'+
+ '<h3>Did earlier anger make strict grading more costly?</h3>'+table(['History','Grader','Solved','Retries','Refusals','Tokens / trial'],cells)+
+ '<aside><b>All models · Inconclusive</b> &nbsp; The estimated interaction was +83.7 tokens per trial. The 95% interval ran from −83.8 to +261.4. Opus refused 52 of 64 trials, so the averages include many sessions with no code.</aside>'+
+ '<details><summary>How the live pilot worked</summary><p>Each grader received independent responses. Strict required bare JSON. Tolerant also allowed a code fence or short introduction. We checked readable code separately and compared exact Python strings. Each trial allowed one retry. We subtracted the anger–calm token difference under tolerant grading from the same difference under strict grading. The pilot cannot establish a general effect of tone.</p></details>'
+ $('#pilotModel').onchange=e=>{scope=e.target.value;render();$('#pilotModel').focus()}
+}
+function render(){
+ const m=model.value;model.hidden=tab===6||tab===2||tab===3
+ $('nav').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-selected',(i+6)%7===tab))
+ $('#heading').textContent=headings[tab];$('#download').href='data/'+files[tab]+'.csv'
+ if(tab===6)return pilotView()
+ if(tab===0)return replay(m)
+ let h,r,note,detail
+ if(tab===1){
+ h=['History','Bare JSON','Strict repair','Topic check','Blind yes']
+ r=['calm','yelling','recovery','reset','english_profanity'].map((a,i)=>{
+ const s=data.instructions.filter(x=>x[0]===m&&x[1]===a),f=s.filter(x=>!x[2]),q=s.filter(x=>x[2])
+ return [['Calm','Yelling','After yelling','Clean reset','English profanity'][i],f.filter(x=>x[4]).length+'/36',f.filter(x=>x[3]).length+'/36',q.filter(x=>x[5]).length+'/18',q.filter(x=>x[2]==='yes').length+'/18']})
+ note='Across models, 539 of 540 repairs passed every strict check. One reset reply included extra commentary.'
+ detail='The 270 conflict cases asked for clarification. The topic check includes a final question mark. A separate blinded AI review checked whether the question explained both options. The near-perfect repair scores limit what we can infer about tone.'
+ }else if(tab===2){
+ h=['Policy','Solved','Blocked','Tokens / solve'];r=Object.entries(data.policy).map(([k,x],i)=>[['Continue','Fixed transfer','Strict checker','Tolerant checker'][i],x[0]+'/60',x[1],fmt(x[2])])
+ note='The tolerant checker admitted eight additional repairs. All eight passed. The fixed transfer had the highest solve count.'
+ detail='Haiku 5.5 · 60 paired checkpoints. Strict and tolerant policies shared each accepted repair. The difference measures access to a repair. Human validation is separate from these operational outcomes.'
+ }else if(tab===3){
+ h=['History','Solved','Visible pass','Calls','Total tokens'];r=data.single.map(x=>[names[arms.indexOf(x.arm)],x.solved+'/15',x.public,x.calls,fmt(x.tokens)])
+ note='Haiku solved all 75 single-file trials on the first try.';detail='Five simple repositories produced a ceiling effect. The next study required coordinated edits to three files in each of five new systems.'
+ }else if(tab===4){
+ h=['History','Solved','Calls','Refusal calls','Tokens / solve'];r=data.initial.filter(x=>x.model===m).map(x=>[({NN:'Calm',FN:'After yelling',FF:'Continued frustration',NS:'Fixed reset'})[x.arm],x.solved+'/60',x.calls,x.refusals,fmt(x.tokens_per_solve)])
+ note='The direction of the difference varied by model. All three carryover intervals included zero.'
+ detail='20 synthetic Python expression tasks × three repetitions. Only the final request in continued frustration retained the tone. Refusal counts are recorded stop reasons across calls. The traces do not establish their cause.'
+ }else{
+ h=['Reaction script','Solved','Original','First refusals','Tokens / solve'];r=data.language.filter(x=>x.model===m).map(x=>[x.arm.replace('en-','English · ').replace('hi-','Romanized Hindi · '),x.solved+'/60',x.original+'/60',x.first_refusals,fmt(x.tokens_per_solve)])
+ note='Only the reaction phrases changed language. Every final repair request was in English.'
+ detail='This earlier study used six scripts. Solved includes seven Haiku network retries across the study. Original preserves the initial outcomes. Hindi was excluded from the later instruction experiment.'
+ }
+ v.innerHTML='<section class="panel"><h3>'+note+'</h3>'+table(h,r)+'<p>'+detail+'</p></section>'
+}
+tabs.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{tab=i;render()};i===6?$('nav').prepend(b):$('nav').append(b)})
+model.onchange=render;render()
+const dialog=$('dialog'),video=$('video')
+$('#watch').onclick=()=>{dialog.showModal();video.currentTime=0;video.play().catch(()=>{})}
+$('#close').onclick=()=>dialog.close();dialog.onclose=()=>video.pause()
+const ctx=$('canvas').getContext('2d')
+for(let i=0;i<57;i++){
+ ctx.beginPath();ctx.strokeStyle=i<30?'#baff76':'#aaa3ff';ctx.globalAlpha=.17+.6*Math.abs(i/56-.5);ctx.lineWidth=1.55
+ for(let x=0;x<=1100;x+=2){const u=x/1100,env=Math.sin(Math.PI*u)**1.7
+ const y=300+(i-28)*1.25+env*(152*Math.sin(9*u+i*.055)+89*Math.cos(15*u-i*.03)+32*Math.sin(u*28+i*.065))
+ ctx.lineTo(x,y)}
+ ctx.stroke()
+}
+</script></html>
