@@ -71,7 +71,7 @@ const label=plane(bx,0,1.565,2.18,2.18,art(512,512,(g,t)=>{
 const screen=plane(-1.45,-.29,1.145,6.19,1.48,null)
 const displays=[
  ['CHAT HISTORY','Still failing', '#ff7451'],['AFTERTYPE','Scoring…'],['SEVEN STUDIES','3,342 trials'],
- ['V3   /   192 TRIALS','Strict JSON'],['V3   /   192 TRIALS','Allow wrappers'],['V3   /   192 TRIALS','Printing…'],['REPLAY','Checking…'],
+ ['STRICT GRADER   /   96 TRIALS','51 retries'],['FLEXIBLE GRADER   /   96','18 retries'],['V3   /   192 TRIALS','Printing…'],['REPLAY','Checking…'],
  ['REPLAY','Complete'],['AFTERTYPE','Ready'],
  ['CALM HISTORY','Try again.'],['ANGRY HISTORY','F***ING FIX IT!','#ff7451'],
  ['SAME FINAL REQUEST','Please fix it.']
@@ -112,19 +112,24 @@ const chat=sheet('#fff3d7',(g,t,f,rule)=>{
  t('FIX THE',96,2185,171,black,'Impact');t('F***ING',592,2185,163,red,'Impact');t('BUG!',1050,2185,137,black,'Impact');rule(2290)
 })
 const slip=sheet('#fffcf1',(g,t,f,rule)=>{
- t('AFTERTYPE   /   V3 PILOT   /   RETRIES',94,130,50,blue)
- t('STRICT',105,280,61,black,'Arial Black')
- t('TOLERANT',732,280,61,black,'Arial Black')
- t('51',94,523,250,red,'Arial Black');t('18',742,523,250,green,'Arial Black')
- t('96 trials per grader',103,633,72,black,'Arial');rule(710)
- t('26',82,1030,301,black,'Arial Black')
- t('correct first replies',94,1160,94,black,'Arial')
- t('rejected for format',94,1280,94,red,'Arial')
- rule(1350);t('22',86,1640,290,green,'Arial Black')
- t('retries repeated the code',100,1750,82,black,'Arial')
- f(88,1820,1232,493,'#142121')
- t('DID ANGER ADD MORE TOKENS?',131,1944,64,cream)
- t('Inconclusive',121,2124,140,'#bcff81','Arial Black')
+ t('V3 PILOT    /    SUCCESSFUL REPAIRS',94,128,54,blue)
+ t('CALM',112,277,67,black,'Arial Black')
+ t('AFTER ANGER',700,277,64,black,'Arial Black')
+ t('54',96,509,234,blue,'Arial Black');t('58',700,509,234,red,'Arial Black')
+ t('of 96',438,502,72,black,'Arial');t('of 96',1042,502,72,black,'Arial')
+ t('Same bugs. Same final request.',100,632,74,black,'Arial');rule(705)
+ t('SOLVES / 32',99,823,62,blue);t('CALM',759,823,58,blue,'Courier New','center');t('AFTER ANGER',1111,823,56,blue,'Courier New','center')
+ for (const [i,[model,calm,angry]] of [['Haiku',23,23],['Sonnet',30,28],['Opus',1,7]].entries()){
+  const y=954+i*133
+  t(model,100,y,87,black,'Arial');t(String(calm),759,y,90,black,'Arial','center');t(String(angry),1111,y,90,black,'Arial','center')
+ }
+ t('Opus refused in 52 of 64 trials.',101,1344,65,red,'Arial')
+ rule(1405)
+ t('26',91,1660,230,black,'Arial Black')
+ t('working replies',475,1554,89,black,'Arial');t('failed on format.',475,1655,89,red,'Arial')
+ f(88,1770,1232,550,'#142121')
+ t('22',124,2040,238,'#bcff81','Arial Black')
+ t('retries sent back',485,1923,84,cream,'Arial');t('identical code.',485,2026,84,cream,'Arial')
 })
 // Deform the continuous strip in world space. The inlet swallows the leading edge.
 function strip(map,dir){
@@ -147,7 +152,7 @@ function strip(map,dir){
 }
 const input=strip(chat,1),output=strip(slip,-1)
 const stamp=plane(0,-15.86,2.35,7.22,.64,art(1150,110,(g,t,f)=>{
- f(0,0,1150,110,'#bcff81');t('8 TASKS   /   55 REFUSALS',575,81,68,black,'Courier New','center')
+ f(0,0,1150,110,'#bcff81');t('SAME CODE. SECOND CALL.',575,81,72,black,'Courier New','center')
 }))
 const hud=new T.Scene(),front=new T.OrthographicCamera(-960,960,540,-540,.1,10)
 front.position.z=3
@@ -166,19 +171,19 @@ const subs=[
  [10.7,14.3,'Same bug. Different histories. Same final request.'],
  [14.45,18.4,'We tested Claude Haiku, Sonnet and Opus.'],
  [18.5,22.2,'3,342 scored trials across seven studies.'],
- [22.35,27,'In 192 trials, we tested two grading rules.'],
- [27.2,30.5,'In a calm chat, Sonnet passed every test. Still rejected.'],
- [30.65,33.6,'The retry cost another 718 tokens.'],
- [33.7,36.85,'The retry dropped two lines of Markdown.'],
+ [22.3,26.95,'In 192 trials, we tested two rules for formatting.'],
+ [27.2,30.5,'In a calm chat, Sonnet passed every test.'],
+ [30.65,33.6,'The grader still asked it to try again.'],
+ [33.7,36.85,'The retry removed two lines of Markdown.'],
  [37.05,41.35,'The Python stayed exactly the same.'],
- [42.1,45.9,'Strict grading triggered 51 retries. Tolerant grading, 18.'],
- [46.05,49.15,'26 working answers failed the format check.'],
- [49.25,52.05,'22 retries repeated identical code.'],
- [52.2,55.96,'Did strict grading amplify the effect of anger?']
+ [42.05,45.45,'So, does yelling at AI work?'],
+ [45.55,49.45,'Yelling didn’t reliably improve or hurt accuracy.'],
+ [49.55,52.06,'But sometimes the code was already right.'],
+ [52.15,55.72,'The grader asked for it again.']
 ].map(([a,b,s])=>[a,b,caption(s)])
 const endArt=art(1920,1080,(g,t,f)=>{
  t('AFTERTYPE',960,288,182,cream,'Arial Black','center')
- t('What happens after you stop yelling at AI?',960,394,71,'#caff84','Arial','center')
+ t('Check the format before asking for another fix.',960,394,65,'#caff84','Arial','center')
  t('ARYAN NAGWEKAR    /    GITHUB.COM/ARYAN-NAGWEKAR/AFTERTYPE',960,1020,34,cream,'Courier New','center')
 })
 const endCard=new T.Mesh(new T.PlaneGeometry(1920,1080),new T.MeshBasicMaterial({map:endArt,transparent:true}))
@@ -194,7 +199,7 @@ function sceneAt(time){
  const state=[22.22,25,29.7,32.3,34.5,49.9,52,55.8].filter(v=>t>=v).length
  screen.material.map=displays[t>=15.8&&t<21.1?(t<17.55?9:t<19.25?10:11):state]
  pilot.material.color.set(state===0?red:state===4||state>=7?'#76fd3c':'#ffb717')
- stamp.visible=t>=52&&t<55.15;stamp.scale.setScalar(1+.6*(1-S((t-52)/.2)))
+ stamp.visible=time>=52.6&&t<55.15;stamp.scale.setScalar(1+.6*(1-S((time-52.6)/.23)))
  // Optical moves. x,y target, view width, horizontal & vertical offset, roll.
  let shot
  function move(a,b,start,len){let p=S((t-start)/len);shot=a.map((v,i)=>v+(b[i]-v)*p)}
@@ -207,8 +212,8 @@ function sceneAt(time){
  else if(t<29.7)move([-.4,1.22,13,-5,-6,.17],[0,.25,15.8,1,-6,0],25,4.7)
  else if(t<34.5)move([-1.44,-.5,9.2,1,-2,-.05],[-1.45,-.43,8.1,0,-.3,0],29.7,4.8)
  else if(t<39.4)move([0,-.6,16.2,3,-6,.08],[0,-4.63,12.3,0,-1,0],34.5,4.9)
- else if(time<51.7){
-  shot=[0,-4.85-3.85*S((time-44.55)/2.1)-3.55*S((time-47.6)/2.25),11.8,1.2*Math.sin(t),-1,.035*Math.sin(t)]
+ else if(time<51.9){
+  shot=[0,-4.85-4.16*S((time-44.72)/1.15)-3.35*S((time-48.5)/1.22),11.8,1.2*Math.sin(t),-1,.035*Math.sin(t)]
  }else if(t<55.2)move([0,-14.55,11.3,-1,-2,.04],[0,-15.21,9.9,0,-.3,0],51.2,2.7)
  else move([0,-15.2,10,0,0,0],[0,1.87,27,2,-7,-.062],55.2,1.47)
  const [x,y,w,dx,dy,r]=shot
@@ -241,7 +246,7 @@ const tickets=[0,1].map(i=>{
   if(!i){t('```json',89,380,57,'#ff8d64');t('```',89,710,57,'#ff8d64')}
   t('if not first:',89,466,51,cream);t('    joined += separator',89,534,51,cream);t('joined += word_or_phrase',89,602,51,cream)
   t('5/5 TESTS PASSED',48,902,58,green,'Arial')
-  t(i?'+718 tokens':'474 tokens',45,1043,102,black,'Arial Black')
+  t(i?'ACCEPTED':'REJECTED',45,1043,104,i?green:red,'Arial Black')
  })
  const p=prop(8,8.96,paper,.14+i*.04),shadow=prop(12,13,shade,-.3)
  return {p,shadow}

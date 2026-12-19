@@ -37,16 +37,21 @@ details{margin-top:18px}summary{cursor:pointer;color:var(--mint)}details p{margi
 @media(max-width:850px){nav{gap:0 18px}nav button{padding:10px 0}.grid{grid-template-columns:1fr;gap:10px}.hero p{max-width:75%}canvas{opacity:.4}.panel{padding:20px}.hero{padding:34px 0}header .row{gap:8px}}
 @media(max-width:600px){.hero p{max-width:100%;font-size:16px}.bar{grid-template-columns:95px 1fr 60px;gap:8px;font-size:13px}.controls{display:grid;grid-template-columns:repeat(3,1fr);width:100%;gap:0}.controls button{font-size:12px;padding:8px 5px}.panel{padding:16px}.track{height:23px}.num{font-size:14px}canvas{opacity:.22}header{padding:16px 0}.hero{padding-top:28px}header .row{width:100%}nav{gap:0 15px}nav button{font-size:13px}th,td{font-size:12px;padding:11px 8px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.outcomes{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:24px 0}
+.result{font-size:clamp(42px,5vw,74px);line-height:1.2;letter-spacing:-.06em;font-weight:700;color:var(--mint);margin:4px 0 14px}
+.outcomes>div+div .result{color:var(--lav)}.result span{font-size:clamp(16px,1.9vw,25px);letter-spacing:-.03em;color:#f3f5f2}
+.outcomes .track{height:12px}.context{font-size:18px;max-width:960px;color:#e8eee4}
+@media(max-width:600px){.outcomes{gap:15px}.result span{display:block}.outcomes small{font-size:10px;letter-spacing:0}.context{font-size:16px}}
 </style>
 <header><div class="brand"><svg width="34" height="32" viewBox="0 0 34 32"><path d="M2 12v8m6-13v18M14 1v30M20 9v14M26 4v24M32 13v6" fill="none" stroke="#baff76" stroke-width="3"/></svg>AFTERTYPE</div><div class="row"><a class="btn" href="report.pdf">Research report ↗</a><button class="go" id="watch">▶ &nbsp; Watch film · 1:00</button></div></header>
-<main><section class="hero"><canvas aria-hidden="true" width="1100" height="590"></canvas><div class="eyebrow">3,342 scored trials &nbsp; / &nbsp; 7 studies &nbsp; / &nbsp; 3 models</div><h1>What happens after<br>you <span class="lime">stop yelling</span> at AI?</h1><p>We tracked what changed after developers calmed down and how often the grader asked for working code twice.</p></section>
+<main><section class="hero"><canvas aria-hidden="true" width="1100" height="590"></canvas><div class="eyebrow">3,342 scored trials &nbsp; / &nbsp; 7 studies &nbsp; / &nbsp; 3 models</div><h1>What happens after<br>you <span class="lime">stop yelling</span> at AI?</h1><p>Yelling didn’t reliably improve or hurt coding accuracy. We also found 22 cases where the grader asked for another fix and got exactly the same working code back.</p></section>
 <nav aria-label="Studies"></nav><div class="split"><h2 id="heading"></h2><select id="model" aria-label="Claude model"><option value="haiku">Haiku 5.5</option><option value="sonnet">Sonnet 5.5</option><option selected value="opus">Opus 5.5</option></select></div>
 <div id="view" aria-live="polite"></div></main><footer><span>Aryan Nagwekar · Rutgers M.S. ECE</span><a id="download" download>↓ Download study CSV</a></footer>
 <dialog><div class="split"><b>AFTERTYPE &nbsp; / &nbsp; 60 seconds</b><button id="close">Close ×</button></div><video poster="film/poster.jpg" controls playsinline muted preload="none" src="film/aftertype.mp4"></video></dialog>
 <script>
 const data=/*DATA*/, $=s=>document.querySelector(s),v=$('#view'),model=$('#model')
 const tabs=['Scoring replay','Instruction following','Handoffs','Single-file pilot','Tone histories','Language study','Live pilot']
-const headings=['How much did the parser matter?','Did the models follow instructions?','Which handoffs let repairs through?','Could the pilot separate conditions?','Did earlier frustration carry over?','How did reaction wording change outcomes?','When working code gets rejected']
+const headings=['How much did the parser matter?','Did the models follow instructions?','Which handoffs let repairs through?','Could the pilot separate conditions?','Did earlier frustration carry over?','How did reaction wording change outcomes?','Did the AI fix more bugs after the yelling stopped?']
 const files=['repairs','instructions','handoffs','single','initial','language','pilot']
 const arms=['calm','continued_yelling','calmed_down','fixed_restart','skill_restart']
 const names=['Calm','Continued yelling','After yelling','Fixed reset','Skill reset']
@@ -69,6 +74,23 @@ function replay(m){
  $('#system').onchange=e=>{repo=e.target.value;render();$('#system').focus()}
  v.querySelectorAll('[data-mode]').forEach(btn=>btn.onclick=()=>{mode=+btn.dataset.mode;render();$('[data-mode="'+mode+'"]').focus()})
 }
+function tonePanel(rs){
+ const histories=['calm','anger']
+ const count=(rows,field)=>rows.reduce((sum,r)=>sum+r[field],0)
+ const byHistory=(rows,field)=>histories.map(t=>count(rows.filter(r=>r.tone===t),field))
+ const pair=byHistory(rs,'solved'),n=rs.length/2
+ const byModel=['haiku','sonnet','opus'].filter(m=>scope==='all'||scope===m)
+ const stats=byModel.map(m=>{
+  const subset=rs.filter(r=>r.model===m)
+  const [c,a]=byHistory(subset,'solved'),[rc,ra]=byHistory(subset,'refusal')
+  return [m[0].toUpperCase()+m.slice(1),c+' / 32',a+' / 32',rc+' / 32',ra+' / 32']
+ })
+ const totals=pair.map((v,i)=>'<div><small>'+(i?'ANGRY, THEN CALM':'CALM THROUGHOUT')+'</small><div class="result">'+v+' <span>of '+n+' solved</span></div><div class="track"><div class="fill" style="background:var(--'+(i?'lav':'mint')+');width:'+v*100/n+'%"></div></div></div>').join('')
+ const notes={all:'Haiku tied. Sonnet solved two fewer after anger. Opus solved six more, but it also refused ten fewer. The four extra solves overall don’t establish that yelling helped.',haiku:'Haiku solved the same number in both groups and never refused. Equal totals can still hide differences on individual tasks.',sonnet:'Sonnet solved two fewer after anger. Eight tasks are too few to treat that difference as a general rule.',opus:'Opus refused 31 calm trials and 21 after anger. It attempted more fixes in the second group, so the higher solve count alone can’t tell us whether its code improved.'}
+ return '<div class="outcomes">'+totals+'</div><p class="context">'+notes[scope]+'</p>'+
+ table(['Model','Solved · calm','Solved · after anger','Refused · calm','Refused · after anger'],stats)+
+ '<small>Same final request, eight Python tasks, two attempts at most per trial. Each group includes both graders. A refusal ended the trial.</small>'
+}
 function pilotView(){
  const rs=data.pilot.filter(r=>scope==='all'||r.model===scope)
  const count=(a,k)=>a.reduce((s,r)=>s+r[k],0)
@@ -80,10 +102,11 @@ function pilotView(){
   cells.push([tone==='anger'?'After anger':'Calm',grader,count(a,'solved')+' / '+a.length,count(a,'retry'),count(a,'refusal'),(count(a,'tokens')/a.length).toFixed(1)])
  }
  v.innerHTML='<div class="panel"><div class="split"><span class="eyebrow">V3 &nbsp; / &nbsp; '+rs.length+' live trials · 8 public tasks</span><select id="pilotModel" aria-label="Pilot model">'+['all','haiku','sonnet','opus'].map((m,i)=>'<option value="'+m+'" '+(m===scope?'selected':'')+'>'+['All three models','Haiku 5.5','Sonnet 5.5','Opus 5.5'][i]+'</option>').join('')+'</select></div>'+
+ tonePanel(rs)+'</div><h2>Why ask for working code twice?</h2><div class="panel"><p>One grader required a strict format. The other allowed simple formatting around the answer. We ran the code separately to see whether it worked.</p>'+
  '<div class="grid"><div><div class="pct">'+(count(rs,'rejected')?count(rs,'same'):'—')+' <span '+(count(rs,'rejected')?'':'hidden')+' style="font-size:.48em;letter-spacing:-.04em;color:var(--muted)">/ '+count(rs,'rejected')+'</span></div><p>'+(count(rs,'rejected')?'format rejections of working first answers led to identical Python on retry.':'No working first answer was rejected for format in this group.')+'</p></div><div><h3>Trials that needed a retry</h3>'+bar('strict','Strict JSON')+bar('tolerant','Tolerant')+'</div></div>'+
- '<div class="split" style="margin-top:22px"><p>Sonnet used 718 more tokens to remove two lines of Markdown.</p><a class="btn go" href="replay.html">Replay the Sonnet retry ↗</a></div></div>'+
+ '<div class="split" style="margin-top:22px"><p>Sonnet passed all five checks. Its second reply removed two lines of formatting.</p><a class="btn go" href="replay.html">Replay the Sonnet retry ↗</a></div></div>'+
  '<h3>Did earlier anger make strict grading more costly?</h3>'+table(['History','Grader','Solved','Retries','Refusals','Tokens / trial'],cells)+
- '<aside><b>All models · Inconclusive</b> &nbsp; The estimated interaction was +83.7 tokens per trial. The 95% interval ran from −83.8 to +261.4. Opus refused 52 of 64 trials, so the averages include many sessions with no code.</aside>'+
+ '<aside><b>All models · The estimate is uncertain</b> &nbsp; The estimated effect of anger on text processed was 83.7 tokens larger under strict grading. Tokens are pieces of text the model reads or writes. The 95% interval ran from −83.8 to +261.4. Opus refused 52 of 64 trials, so the averages include many sessions with no code.</aside>'+
  '<details><summary>How the live pilot worked</summary><p>Each grader received independent responses. Strict required bare JSON. Tolerant also allowed a code fence or short introduction. We checked readable code separately and compared exact Python strings. Each trial allowed one retry. We subtracted the anger–calm token difference under tolerant grading from the same difference under strict grading. The pilot cannot establish a general effect of tone.</p></details>'
  $('#pilotModel').onchange=e=>{scope=e.target.value;render();$('#pilotModel').focus()}
 }
